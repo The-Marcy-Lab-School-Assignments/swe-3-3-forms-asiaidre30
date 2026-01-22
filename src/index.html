@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NYC Tech Summit 2026</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header class="page-header">
+      <h1>NYC Tech Summit 2026</h1>
+      <p>March 15, 2026 | 9:00 AM – 5:00 PM | Manhattan Conference Center</p>
+    </header>
+
+    <main>
+      <form action="https://formspree.io/f/mnjjwknr" method="POST">
+        <h2>Event RSVP</h2>
+
+        <div class="row">
+          <div class="form-group">
+            <label for="first-name">First Name</label>
+            <input type="text" id="first-name" name="firstName" required />
+          </div>
+
+          <div class="form-group">
+            <label for="last-name">Last Name</label>
+            <input type="text" id="last-name" name="lastName" required />
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required />
+          </div>
+
+          <div class="form-group">
+            <label for="tickets">Number of Tickets</label>
+            <input
+              type="number"
+              id="tickets"
+              name="numberOfTickets"
+              min="1"
+              max="10"
+              value="1"
+            />
+          </div>
+        </div>
+
+        <fieldset>
+          <legend>Lunch Preference</legend>
+
+          <label>
+            <input type="radio" name="lunch" value="vegetarian" required />
+            Vegetarian
+          </label>
+
+          <label>
+            <input type="radio" name="lunch" value="vegan" />
+            Vegan
+          </label>
+
+          <label>
+            <input type="radio" name="lunch" value="meat" />
+            Meat
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Workshop Sessions</legend>
+
+          <label>
+            <input type="checkbox" name="workshops" value="frontend" />
+            Frontend Development
+          </label>
+
+          <label>
+            <input type="checkbox" name="workshops" value="backend" />
+            Backend Development
+          </label>
+
+          <label>
+            <input type="checkbox" name="workshops" value="design" />
+            UI / UX Design
+          </label>
+        </fieldset>
+
+        <div class="form-group">
+          <label for="requests">Special Requests or Notes</label>
+          <textarea
+            id="requests"
+            name="requests"
+            rows="4"
+            placeholder="Dietary restrictions, accessibility needs, questions, etc."
+          ></textarea>
+        </div>
+
+        <button type="submit">Submit RSVP</button>
+      </form>
+    </main>
+
+    <footer class="page-footer">
+      <p>&copy; 2026 NYC Tech Summit</p>
+    </footer>
+  </body>
+</html>
